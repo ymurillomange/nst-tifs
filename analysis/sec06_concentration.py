@@ -79,8 +79,7 @@ H = np.zeros((10, len(bins) - 1))
 for p in range(1, 11):
     H[p - 1], _ = np.histogram(rec.loc[rec.pos == p, "size"], bins=bins)
 tot = H.sum(0)
-# Normalize column-wise so each 20-byte length bin adds up to 100% across record indices 1..10.
-# That way we can compare where tickets sit in the handshake at a glance regardless of bin popularity.
+# normalize each 20-byte length bin to 100% across record indices 1..10
 Pct = np.where(tot > 0, 100 * H / np.where(tot > 0, tot, 1), np.nan)
 cmap = plt.get_cmap("Greys").copy()
 cmap.set_bad("white")

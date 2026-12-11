@@ -21,7 +21,7 @@ CONNECTION_COLUMNS = [
     "conn_id",  # connection identifier inside the capture
     "src_port",  # client source port
     "dst_ip",  # destination IP address
-    "server_name",  # TLS SNI (ground truth only, never exposed to any classifier!)
+    "server_name",  # TLS SNI (ground truth only, never exposed to any classifier)
     "cipher_suite",  # 4865: TLS_AES_128_GCM_SHA256, 4866: TLS_AES_256_GCM_SHA384
     "record_indices",  # Server-to-client record indices carrying NST messages.
     "record_lengths",  # wire length of each NST record (header included)
@@ -274,7 +274,7 @@ def visit_bags(df):
         DataFrame sorted by (site_id, visit) with n_conn, n_own, nst_bag, and ip_bag columns.
     """
     d = df.assign(own=~df.server_name.isin(BACKGROUND_SNIS))
-    # Keep background connections in the bags! An on-path observer under ECH cannot filter them out by SNI.
+    # Keep background connections in the bags: an on-path observer under ECH cannot filter them out by SNI.
     b = d.groupby(["site_id", "visit", "url"]).agg(
         n_conn=("signature", "count"),
         n_own=("own", "sum"),

@@ -2,7 +2,7 @@
 """Page-load stability and multiset Jaccard similarity of NST bags in Deep (Fig. 7, Section VIII-A).
 
 Computes connection counts, first-party vs. third-party shares, per-site CV, intra/inter-class Jaccard
-similarities (Eq. 13), and 1-NN accuracy. Outputs: results/figures/fig_cv_jaccard.pdf, sec08_page_signature.{txt,json}.
+similarities (Eq. 12), and 1-NN accuracy. Outputs: results/figures/fig_cv_jaccard.pdf, sec08_page_signature.{txt,json}.
 """
 import os
 import sys
@@ -34,7 +34,7 @@ cv = bags.groupby("site_id").n_conn.agg(lambda s: s.std() / s.mean() * 100 if s.
 R(f"CV of the connections per visit: median {cv.median():.1f}% | sites below 10%: {100 * (cv < 10).mean():.1f}% | "
   f"below 30%: {100 * (cv < 30).mean():.1f}%")
 
-# Build dense multiset count matrix X for Jaccard similarity (Eq. 13).
+# Build dense multiset count matrix X for Jaccard similarity (Eq. 12).
 tokens = bags.nst_bag.fillna("").str.split()
 vocab = {t: i for i, t in enumerate(sorted({t for l in tokens for t in l}))}
 X = np.zeros((len(bags), len(vocab)), dtype=np.float64)

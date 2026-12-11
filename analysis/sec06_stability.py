@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Signature determinism and NST record padding check in Deep (Section VI-E).
 
-Quantifies ticket issuance rates, modal share delta(s) (Eq. 8), causes of multi-signature server names, and
-padding residue against Eq. 5. Writes results/sec06_stability.{txt,json}.
+Quantifies ticket issuance rates, modal share delta(s) (Eq. 7), causes of multi-signature server names, and
+padding residue against Eq. 6. Writes results/sec06_stability.{txt,json}.
 """
 import os
 import sys
@@ -22,7 +22,7 @@ issues = df.groupby("server_name").signature.agg(lambda s: (s != "NO_NST").mean(
 R(f"server names that issue tickets: always {100 * (issues == 1).mean():.1f}% | sometimes "
   f"{100 * ((issues > 0) & (issues < 1)).mean():.1f}% | never {100 * (issues == 0).mean():.1f}%")
 
-# compute modal share delta(s) per server name (Eq. 8)
+# compute modal share delta(s) per server name (Eq. 7)
 delta = t.groupby("server_name").signature.agg(lambda s: s.value_counts().iloc[0] / len(s))
 n = t.groupby("server_name").size()
 R(f"delta(s) = 1: {100 * (delta == 1).mean():.1f}% of the server names | delta(s) >= 0.95: {100 * (delta >= 0.95).mean():.1f}% | "
@@ -94,13 +94,13 @@ for name, sigs in several.items():
 R(f"server names with more than one signature: {len(several):,} | "
   + " | ".join(f"{k}: {v}" for k, v in pd.Series(cause).value_counts().items()))
 
-# check for NST record padding against Eq. 5: each TLS 1.3 record adds 22 B overhead
+# check for NST record padding against Eq. 6: each TLS 1.3 record adds 22 B overhead
 # (5 B header + 1 B inner content type + 16 B AEAD tag) plus 4 B handshake header per ticket
 lengths = t.record_lengths.str.split("_").apply(lambda l: [int(x) for x in l])
 nst = t.nst_lengths.str.split("_").apply(lambda l: [int(x) for x in l])
 residue = lengths.apply(sum) - 22 * lengths.str.len() - nst.apply(lambda l: sum(x + 4 for x in l))
 padded = t[residue != 0]
-R(f"record length equal to the prediction of Eq. 5 without padding: {100 * (residue == 0).mean():.2f}% of the connections with tickets")
+R(f"record length equal to the prediction of Eq. 6 without padding: {100 * (residue == 0).mean():.2f}% of the connections with tickets")
 R(f"padded connections: {len(padded):,} to {padded.server_name.nunique()} server names of "
   f"{padded.entity.value_counts().to_dict()}")
 R.value("no_padding_pct", 100 * (residue == 0).mean())

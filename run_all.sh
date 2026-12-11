@@ -25,7 +25,7 @@ fi
 
 mkdir -p "${NST_RESULTS:-results}"
 for name in "${LIST[@]}"; do
-    # strip optional analysis/ prefix and .py suffix so callers can pass either form cleanly
+    # strip optional analysis/ prefix and .py suffix so either form is accepted
     name="${name%.py}"
     name="${name#analysis/}"
     echo "=== $name"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Evaluate LUT signature matching without session keys (Eqs. 3 and 4, Section VI-E).
+"""Evaluate LUT signature matching without session keys (Eqs. 4 and 5, Section VI-E).
 
 Profiles a signature LUT from visits 1-80 of Deep and matches raw server-to-client record lengths in visits 81-100.
 Requires Deep dissector logs via NST_LOGTLS=/path/to/deep/logtls; writes results/sec06_lut_matching.{txt,json}.

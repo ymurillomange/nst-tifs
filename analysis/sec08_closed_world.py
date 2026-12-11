@@ -2,7 +2,7 @@
 """Closed-world website fingerprinting on Deep (Table VI, Section VIII-B).
 
 Evaluates a 10-tree RF on NST, IP, and NST+IP bags under random and ordered splits, measures tree size,
-computes the Bayes-optimal upper bound Acc_max (Eq. 14), and lists the most confused site pairs.
+computes the Bayes-optimal upper bound Acc_max (Eq. 13), and lists the most confused site pairs.
 Outputs: results/sec08_closed_world.{txt,json,csv}.
 """
 import os
@@ -52,7 +52,7 @@ R(f"NST forest: max_features=sqrt({len(vec.vocabulary_)})={int(np.sqrt(len(vec.v
   f"{np.median(depth):g} (min {min(depth)}, max {max(depth)}) | leaves: median {np.median([e.get_n_leaves() for e in rf.estimators_]):,.0f}")
 del rf
 
-# Compute Acc_max bound (Eq. 14): an optimal classifier can at best guess the majority site per identical visit bag.
+# Compute Acc_max bound (Eq. 13): an optimal classifier can at best guess the majority site per identical visit bag.
 ct = pd.DataFrame({"bag": V.nst_bag, "site": y}).groupby(["bag", "site"]).size().rename("n").reset_index()
 amb = ct.groupby("bag").site.nunique()
 acc_max = ct.groupby("bag").n.max().sum() / len(V)

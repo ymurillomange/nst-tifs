@@ -22,7 +22,6 @@ V = data.load_deep_bags()
 addresses = pd.Series(sorted({ip for b in V.ip_bag for ip in b.split()}))
 cf = set(addresses[addresses.map(is_cloudflare)])
 # Collapse every Cloudflare IPv4 into a single shared token so IP bags lose per-tenant granularity behind the CDN.
-# We use this to test how much IP-based classifiers degrade once Cloudflare rotates or shares edge IPs more aggressively.
 V["ip_agile"] = [" ".join("CLOUDFLARE" if ip in cf else ip for ip in b.split()) for b in V.ip_bag]
 # find sites whose non-background connections predominantly hit Cloudflare
 own = data.load_deep(["site_id", "dst_ip", "server_name"], exclude_background=True)

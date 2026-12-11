@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Anonymity-set reduction under ECH across Deep and Wide (Fig. 6, Section VII-C).
 
-Computes connection-weighted anonymity set sizes A_F(a, s) (Eqs. 10-11) per IP and /24 prefix, and writes
+Computes connection-weighted anonymity set sizes A_F(a, s) (Eqs. 9-10) per IP and /24 prefix, and writes
 results/figures/fig_anonset.pdf and results/sec07_anonymity_set.{txt,json}.
 """
 import os

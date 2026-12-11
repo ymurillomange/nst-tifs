@@ -32,7 +32,7 @@ def results_path(name):
     Returns:
         Full path to the output file inside RESULTS.
     """
-    # ensure the output directory exists before any script tries to open a file in it
+    # create the output directory if needed
     os.makedirs(RESULTS, exist_ok=True)
     return os.path.join(RESULTS, name)
 
@@ -60,7 +60,7 @@ def machine():
     import platform
     cpu = platform.processor() or platform.machine()
     try:
-        # Try reading CPU model string on Linux; other platforms fall back cleanly to platform.processor().
+        # Try reading CPU model string on Linux; other platforms fall back to platform.processor().
         cpu = next(l.split(":", 1)[1].strip() for l in open("/proc/cpuinfo") if l.startswith("model name"))
     except (OSError, StopIteration):
         pass

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Simulated bucket and maximum-length padding of NST records in Deep (Table VII, Section IX).
 
-Rounds every NST record length up to a bucket multiple (32-512 B) or global maximum (Eq. 15), recomputes
+Rounds every NST record length up to a bucket multiple (32-512 B) or global maximum (Eq. 14), recomputes
 conditional entropy and closed-world RF accuracy, and writes results/tables/tab_padding.tex and sec09_padding.{txt,json}.
 """
 import math
@@ -92,7 +92,7 @@ for name, b in POLICIES:
     # conditional uncertainty H(S | IP, F) after padding
     h_ip = H(S, IP, F) - H(IP, F)
     mapping = {}
-    # Memoize padded signature strings across ~160k bags so repeated signatures aren't recomputed every time.
+    # cache the padded form of each signature across the ~160k bags
     bags = np.array([" ".join(mapping.setdefault(t, pad(t, b)) for t in l) for l in tokens], dtype=object)
     vec = models.bag_vectorizer(bags[tr])
     acc = models.rf_accuracy(vec.transform(bags[tr]), y[tr], vec.transform(bags[te]), y[te])

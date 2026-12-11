@@ -22,7 +22,7 @@ def is_cloudflare(ip):
     try:
         x = ipaddress.ip_address(ip)
     except ValueError:
-        # Handle malformed or "(null)" destination strings cleanly instead of crashing.
+        # malformed or "(null)" destination addresses
         return False
     return x.version == 4 and any(x in n for n in CLOUDFLARE_V4)
 
