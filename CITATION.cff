@@ -18,6 +18,10 @@ authors:
     orcid: "https://orcid.org/0000-0002-0831-4042"
     affiliation: Public University of Navarre (UPNA)
 license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25102003
+    description: Dataset of the paper (processed tables and a sample of the raw Deep captures)
 version: 1.0.0
 keywords:
   - TLS 1.3

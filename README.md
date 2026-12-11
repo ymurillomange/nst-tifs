@@ -30,7 +30,7 @@ headers, so a passive observer sees them even when ECH hides the SNI.
 The processed connection tables of the three crawls (Deep, Wide and
 Longitudinal) are on Zenodo, together with a sample of the raw Deep captures
 (pcaps, TLS key logs and dissector output of the first 72 Deep sites):
-<https://doi.org/10.5281/zenodo.XXXXXXX>. To download and unpack the tables
+<https://doi.org/10.5281/zenodo.25102003>. To download and unpack the tables
 into `data/`:
 
 ```

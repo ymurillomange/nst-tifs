@@ -3,7 +3,7 @@ Datasets
 
 The scripts read the processed connection tables of the three crawls from
 here, or from the folder in NST_DATA. They are not in the repository but on
-Zenodo (https://doi.org/10.5281/zenodo.XXXXXXX), in processed_data.tar.zst,
+Zenodo (https://doi.org/10.5281/zenodo.25102003), in processed_data.tar.zst,
 together with a sample of the raw Deep captures. To download and unpack them:
 
   ./get_data.sh

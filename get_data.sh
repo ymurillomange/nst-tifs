@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-ZENODO_RECORD="XXXXXXX"   # Zenodo record id, as in https://zenodo.org/records/<id>
+ZENODO_RECORD="25102003"   # Zenodo record id, as in https://zenodo.org/records/<id>
 FILE=processed_data.tar.zst
 SHA256=cd222ec3b6aa52345257bf2a6b4f0e2a77c90ab6b9383e688915f45ee6e66e72
 
