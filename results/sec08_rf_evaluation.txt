@@ -1,0 +1,21 @@
+1,636 sites, 163,551 visits | random forest of 10 trees
+10-fold cross-validation: 95.66% +- 0.10%
+random split: accuracy 95.7% | macro precision 0.960 | recall 0.957 | F1 0.953
+ 5 trees: accuracy 95.6%
+10 trees: accuracy 95.7%
+20 trees: accuracy 95.7%
+40 trees: accuracy 95.7%
+10 trees, depth limited to 5: accuracy 10.1%
+10 trees, depth limited to 10: accuracy 29.7%
+10 trees, depth limited to 20: accuracy 61.5%
+10 trees, depth limited to 50: accuracy 95.4%
+ 1 training visits per site: accuracy 74.8%
+ 5 training visits per site: accuracy 92.3%
+10 training visits per site: accuracy 93.8%
+50 training visits per site: accuracy 95.2%
+80 training visits per site: accuracy 95.4%
+90 training visits per site: accuracy 95.5%
+monitored sites: 99.6% with 100 sites, 95.6% with 1,636 (largest standard deviation 0.44 points)
+sites with median own connections >= 0: 1,636 sites | Acc_max 96.5% | RF 95.6%
+sites with median own connections >= 2: 1,599 sites | Acc_max 97.2% | RF 96.3%
+sites with median own connections >= 3: 1,554 sites | Acc_max 97.5% | RF 96.6%

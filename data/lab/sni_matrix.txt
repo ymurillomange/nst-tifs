@@ -1,0 +1,14 @@
+server names: x.local (7 chars), a-much-longer-server-name-for-the-sni-test.local (48 chars)
+OpenSSL 3.0   nginx 1.24                 S  short=['7_271_8_271']  long=['7_319_8_319']  depends on the name
+OpenSSL 3.0   Apache 2.4                 S  short=['7_271_8_271']  long=['7_271_8_271']  independent of the name
+OpenSSL 3.0   HAProxy 2.8                S  short=['7_303_8_303']  long=['7_335_8_335']  depends on the name
+OpenSSL 3.0   lighttpd 1.4               S  short=['7_239_8_239']  long=['7_239_8_239']  independent of the name
+OpenSSL 3.5   Node.js 22                 S  short=['7_287_8_287']  long=['7_287_8_287']  independent of the name
+Go 1.24       net/http                   S  short=['7_144']  long=['7_144']  independent of the name
+s2n-tls       s2nd                       S  short=['7_179']  long=['7_179']  independent of the name
+GnuTLS 3.8    gnutls-serv                S  short=['7_257_8_257']  long=['7_257_8_257']  independent of the name
+wolfSSL 5.9   examples/server            S  short=['7_246']  long=['7_246']  independent of the name
+Mbed TLS 3.6  ssl_server2                S  short=['7_165']  long=['7_165']  independent of the name
+Java 21 JSSE  SSLServerSocket            S  short=['7_687']  long=['7_728']  depends on the name
+rustls 0.23   Rust server                S  short=['4_340']  long=['4_422']  depends on the name
+BoringSSL     Rust server (boring 4.22)  S  short=['4_386']  long=['4_386']  independent of the name

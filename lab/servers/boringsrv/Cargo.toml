@@ -1,0 +1,7 @@
+[package]
+name = "boringsrv"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+boring = "4"
+boring-sys = "4"

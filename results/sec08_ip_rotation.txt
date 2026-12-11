@@ -1,0 +1,3 @@
+B2: NST 94.8% | IP 90.0% | NST + IP 96.4% | 173 sites whose IP addresses changed: NST 93.4%, IP 78.3%, NST + IP 90.4%
+B3: NST 94.5% | IP 86.2% | NST + IP 95.0% | 287 sites whose IP addresses changed: NST 94.0%, IP 66.2%, NST + IP 87.3%
+B4: NST 94.2% | IP 84.3% | NST + IP 93.8% | 363 sites whose IP addresses changed: NST 92.5%, IP 67.0%, NST + IP 84.5%

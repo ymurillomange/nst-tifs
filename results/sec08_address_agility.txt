@@ -1,0 +1,7 @@
+addresses of Cloudflare: 2,340 of 19,225 | own connections to Cloudflare: 19.8% | sites with most own connections on Cloudflare: 178 of 1,636
+[random ] NST signatures       dims=   177 accuracy=95.7% | sites on Cloudflare 92.9% | other sites 96.1%
+[random ] IP addresses         dims=18,880 accuracy=97.9% | sites on Cloudflare 97.8% | other sites 98.0%
+[random ] IP addresses, agile  dims=16,558 accuracy=96.6% | sites on Cloudflare 89.7% | other sites 97.5%
+[ordered] NST signatures       dims=   180 accuracy=95.3% | sites on Cloudflare 93.5% | other sites 95.6%
+[ordered] IP addresses         dims=18,661 accuracy=94.8% | sites on Cloudflare 94.6% | other sites 94.9%
+[ordered] IP addresses, agile  dims=16,356 accuracy=92.7% | sites on Cloudflare 84.4% | other sites 93.7%

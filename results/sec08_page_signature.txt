@@ -1,0 +1,6 @@
+connections per visit: median 21 (16 without background traffic) | first-party: 15.4% of the own connections, third-party: 84.6%
+CV of the connections per visit: median 5.3% | sites below 10%: 84.8% | below 30%: 99.1%
+intra-class similarity (median over pairs of visits): 91.8%
+representative first   : inter-class 20.5% | closest other site 68.0% | sites with intra > inter: 100.0% | with intra > closest: 90.1% | 1-NN accuracy 88.1%
+representative random  : inter-class 20.5% | closest other site 68.0% | sites with intra > inter: 100.0% | with intra > closest: 89.9% | 1-NN accuracy 89.9%
+representative centroid: inter-class 20.5% | closest other site 67.7% | sites with intra > inter: 100.0% | with intra > closest: 93.7% | 1-NN accuracy 93.7%

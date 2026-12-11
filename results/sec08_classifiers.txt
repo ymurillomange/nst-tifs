@@ -1,0 +1,15 @@
+machine: Intel(R) Xeon(R) Silver 4310 CPU @ 2.10GHz, 48 cores, 252 GB RAM
+[random ] RF         counts accuracy=95.7% | training 11.5 s | prediction 19,266 visits/s
+[random ] linear SVM counts accuracy=93.8% | training 1604.2 s | prediction 58,415 visits/s
+[random ] MLP        counts accuracy=95.3% | training 2719.0 s | prediction 44,661 visits/s
+[random ] RF         TF-IDF accuracy=95.5% | training 50.8 s | prediction 19,122 visits/s
+[random ] linear SVM TF-IDF accuracy=94.1% | training 364.1 s | prediction 58,894 visits/s
+[random ] MLP        TF-IDF accuracy=95.0% | training 2613.7 s | prediction 50,718 visits/s
+[ordered] RF         counts accuracy=95.3% | training 11.4 s | prediction 20,052 visits/s
+[ordered] linear SVM counts accuracy=93.3% | training 548.1 s | prediction 59,144 visits/s
+[ordered] MLP        counts accuracy=94.9% | training 2468.2 s | prediction 49,235 visits/s
+[ordered] RF         TF-IDF accuracy=95.1% | training 51.9 s | prediction 19,375 visits/s
+[ordered] linear SVM TF-IDF accuracy=93.7% | training 136.3 s | prediction 58,896 visits/s
+[ordered] MLP        TF-IDF accuracy=94.7% | training 2999.7 s | prediction 49,038 visits/s
+other classifiers on counts: 93.3%-95.3% at 42-206 times the time of the RF
+largest change due to TF-IDF: 0.4 points

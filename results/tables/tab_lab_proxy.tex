@@ -1,0 +1,22 @@
+\begin{table*}[!t]
+\caption{\nst Signatures in the Reverse Proxy and Passthrough Lab Scenarios\label{tab:lab-proxy}}
+\centering
+\setlength{\tabcolsep}{3pt}
+\scriptsize
+\newcommand{\cl}[2]{\begin{tabular}[c]{@{}c@{}}#1\\#2\end{tabular}}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Frontend & Base tenant & \cl{Long}{name} & \cl{Alternative}{mode} & \cl{No}{tickets} & 0-RTT & \cl{Ticket}{data} & Deferred & \cl{Other}{library} \\
+\midrule
+nginx 1.24 & \sig{7_271_8_271} (1.3) & \sig{7_303_8_287}$^\ddagger$ (0.1) & NO\_NST & NO\_NST & \sig{7_271_8_271} (1.3) & n/s & n/s & n/a \\
+HAProxy 2.8 & \sig{7_303_8_303} (6.0) & \sig{7_319_8_319} (0.4) & n/s & n/s & \sig{7_303_8_303} (6.0) & n/s & n/s & n/a \\
+Go crypto/tls 1.24 & \sig{7_144} (0.4) & \sig{7_144} (0.4) & \sig{7_71} (--) & NO\_NST & n/s & \sig{7_195} (--) & n/s & n/a \\
+rustls 0.23 & \sig{4_184} ($<$0.1) & \sig{4_184} ($<$0.1) & \sig{4_354} (--) & NO\_NST & \sig{4_200} (--) & n/s & n/s & n/a \\
+OpenSSL 3.0 & \sig{7_255_8_255} (0.2) & \sig{7_287_8_287} (3.5) & NO\_NST & NO\_NST & \sig{7_87_8_87} (0.1) & \sig{7_319_8_319} (0.4) & \sig{14_319} (--) & n/a \\
+\midrule
+HAProxy (L4) & \sig{7_271_8_271} (1.3) & \sig{7_303_8_287}$^\ddagger$ (0.1) & \sig{7_79_8_79} (2.0) & \sig{7_79_8_79} (2.0) & \sig{7_279_8_279} (0.2) & n/s & n/s & \cl{\sig{7_144}}{\sig{4_386}} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\scriptsize Each cell: signature of the full handshake (share in \% of the connections with tickets of \ddeep; --: not observed). Base tenant: default configuration and server name of 8 characters; long name: server name of 32 characters; alternative mode: stateful, or stateless for rustls; no tickets; 0-RTT; per-tenant data in the ticket; deferred: ticket issued after the response of the backend. Upper block: (b) reverse proxies, i.e., nginx, HAProxy and a C edge on OpenSSL 3.0, a Go  reverse proxy and a rustls Acceptor; lower block: (c) HAProxy passthrough (L4) to nginx backends configured as each tenant and to Go and BoringSSL backends (other library, 0.4\% and $<$0.1\%). $^\ddagger$: the session state lies at a 16-byte block boundary, so each ticket randomly takes 287 or 303 bytes. n/s: not supported per tenant; n/a: not applicable.
+\end{table*}

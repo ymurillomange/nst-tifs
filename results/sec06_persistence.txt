@@ -1,0 +1,12 @@
+Wide: 46,188 server names, 45,518 with tickets, of which 39,101 are not in Deep
+LUT of Deep (180 signatures) on Wide, all the connections with tickets: 99.9% of 417,006 connections
+LUT of Deep (180 signatures) on Wide, sites not in Deep: 99.9% of 381,181 connections
+LUT of Deep (180 signatures) on Wide, server names not in Deep: 99.6% of 83,372 connections
+signatures of Wide outside the LUT: 100, 324 connections (0.1%)
+server names with tickets in both campaigns: 6,406
+   same signature                                      5925 (92.5%)
+   different record indices (library or frontend)       183 (2.9%)
+   OpenSSL block boundary only                          162 (2.5%)
+   different lengths, same indices (configuration)      118 (1.8%)
+   Google APIs (cipher suite switch)                     18 (0.3%)
+modal IP address kept: 36.6% of these server names

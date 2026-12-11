@@ -1,0 +1,7 @@
+# 8 measurements (Chrome, two visits) per cell, lab built from scratch (31/10/2026). Counts of (full, resumed) signatures. s2n Z: the failures were caused by an orphan child of s2nd holding the port (fixed by free_ports.sh); measured separately: 7_190 / 5_190 (4 of 4).
+s2n Z                {((), ()): 8}
+nginx long           {(('7_287_8_303',), ()): 1, (('7_287_8_303',), ('5_287',)): 1, (('7_303_8_303',), ('5_303',)): 2, (('7_287_8_303',), ('5_303',)): 2, (('7_287_8_287',), ('5_287',)): 1, (('7_303_8_287',), ('5_303',)): 1}
+OpenSSL edge data    {(('7_319_8_319',), ('5_319',)): 8}
+passthrough long     {(('7_303_8_287',), ('5_287',)): 2, (('7_287_8_303',), ('5_303',)): 2, (('7_287_8_303',), ('5_287',)): 2, (('7_303_8_303',), ('5_287',)): 2}
+nginx base           {(('7_271_8_271',), ('5_271',)): 8}
+OpenSSL edge long    {(('7_287_8_287',), ('5_287',)): 8}

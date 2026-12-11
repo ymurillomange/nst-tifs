@@ -1,0 +1,9 @@
+connections=4,012,384 | H(S)=9.83 | H(S|IP)=1.12 | largest NST record=1014 B
+No padding signatures= 180 I(S;NST)=4.76 I(S;JA4S_NST)=4.85 | H(S|IP,NST)=0.74 (34.2%) | WF accuracy=95.7% | overhead=0.0 B
+32 B       signatures=  79 I(S;NST)=3.38 I(S;JA4S_NST)=3.55 | H(S|IP,NST)=0.99 (11.5%) | WF accuracy=92.6% | overhead=17.9 B
+64 B       signatures=  61 I(S;NST)=2.91 I(S;JA4S_NST)=3.16 | H(S|IP,NST)=1.05 (5.9%) | WF accuracy=90.3% | overhead=39.0 B
+128 B      signatures=  50 I(S;NST)=2.49 I(S;JA4S_NST)=2.91 | H(S|IP,NST)=1.10 (2.0%) | WF accuracy=85.1% | overhead=91.7 B
+256 B      signatures=  43 I(S;NST)=2.44 I(S;JA4S_NST)=2.86 | H(S|IP,NST)=1.11 (0.9%) | WF accuracy=84.5% | overhead=141.6 B
+512 B      signatures=  34 I(S;NST)=2.10 I(S;JA4S_NST)=2.55 | H(S|IP,NST)=1.12 (0.2%) | WF accuracy=78.9% | overhead=217.2 B
+Maximum    signatures=  33 I(S;NST)=1.56 I(S;JA4S_NST)=2.06 | H(S|IP,NST)=1.12 (0.2%) | WF accuracy=62.1% | overhead=576.7 B
+table: /VD0_4SAS8TB_R5/yuri/Research/h2/nst-repo/results/tables/tab_padding.tex

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+venv/
+venvb/
+
+# data: the tables are downloaded from Zenodo (get_data.sh); only data/README.txt and data/lab/ are tracked
+data/deep/
+data/wide/
+data/long/
+data/sites/
+*.pkl
+
+# results: the outputs of the paper are tracked; caches are not
+results/sota_cache_*/
+
+# lab: build outputs and run-time files
+lab/cft/
+lab/libsrc/
+lab/results/run_*/
+**/target/
+**/node_modules/
+lab/servers/gosrv/gosrv
+lab/proxy/goedge/goedge
+lab/proxy/cedge/cedge
+lab/backends/api/api
+lab/servers/javasrv/*.class
+lab/direct/run_*
+lab/proxy/run_*
+lab/proxy/crtlist.run.txt
+lab/**/*.pid
+lab/**/pids.txt
+lab/**/*_error.log

@@ -1,0 +1,14 @@
+{
+ "dst_ip_A_addr_median": 7.0,
+ "dst_ip_A_addr_unique_pct": 0.0,
+ "dst_ip_A_ja4s_median": 7.0,
+ "dst_ip_A_ja4s_unique_pct": 0.08034415379275107,
+ "dst_ip_A_ja4s_nst_median": 2.0,
+ "dst_ip_A_ja4s_nst_unique_pct": 23.864341059160033,
+ "p24_A_addr_median": 38.0,
+ "p24_A_addr_unique_pct": 0.0,
+ "p24_A_ja4s_median": 27.0,
+ "p24_A_ja4s_unique_pct": 0.19308600337268128,
+ "p24_A_ja4s_nst_median": 5.0,
+ "p24_A_ja4s_nst_unique_pct": 16.604494970052915
+}

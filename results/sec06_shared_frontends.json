@@ -1,0 +1,7 @@
+{
+ "single tenant": 24.796043011716925,
+ "shared, one signature": 48.40481844974105,
+ "shared, several signatures": 26.79913853854202,
+ "google_shared_ips_several_signatures_pct": 90.61876247504989,
+ "google_sni_offset_fit_pct": 99.23315197966721
+}

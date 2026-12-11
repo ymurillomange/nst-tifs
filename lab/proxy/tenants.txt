@@ -1,0 +1,10 @@
+# tenant  server name                         factor (with respect to the base tenant)
+base      base.lab                            default configuration of the edge
+long      shop.tenant-with-a-long-name.lab    same as base, server name of 32 characters
+mode      mode.lab                            alternative session mode (stateful <-> stateless)
+notk      notk.lab                            no tickets (documented option)
+zrtt      zrtt.lab                            0-RTT on top of the default configuration
+data      data.lab                            tenant data in the ticket
+dfrd      dfrd.lab                            deferred ticket with backend data
+gosv      gosv.lab                            (passthrough) backend with another library: Go
+bssl      bssl.lab                            (passthrough) backend with another library: BoringSSL

@@ -1,0 +1,11 @@
+signatures measured in the lab: 55 | also observed in Deep: 27 of 180, 31.7% of the connections with tickets
+band at records 7-8: 86.7% of its connections carry a lab signature
+s2n-tls default signature 7_179: 15.0% of the connections with tickets, 621,581 connections
+nginx 1.24: 3 of 4 tenants have a signature different from the base tenant
+HAProxy 2.8: 1 of 2 tenants have a signature different from the base tenant
+Go reverse proxy: 3 of 4 tenants have a signature different from the base tenant
+rustls Acceptor: 3 of 4 tenants have a signature different from the base tenant
+OpenSSL edge (C): 6 of 6 tenants have a signature different from the base tenant
+HAProxy passthrough: 6 of 6 tenants have a signature different from the base tenant
+table: /VD0_4SAS8TB_R5/yuri/Research/h2/nst-repo/results/tables/tab_lab_direct.tex
+table: /VD0_4SAS8TB_R5/yuri/Research/h2/nst-repo/results/tables/tab_lab_proxy.tex

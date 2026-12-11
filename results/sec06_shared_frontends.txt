@@ -1,0 +1,33 @@
+IP addresses (without background traffic): 19,177 | connections: 3,390,053
+  single tenant                 24.8% of the connections, 11,824 addresses
+  shared, one signature         48.4% of the connections, 5,631 addresses
+  shared, several signatures    26.8% of the connections, 1,722 addresses
+shared addresses with several signatures whose record framing differs: 2 of 1,677 (0.00% of the connections)
+Google: shared addresses with more than one signature: 90.6%
+Google 172.217.20.110: 10 server names with >= 50 connections, JA4S ['t130200_1301_234ea6891581']
+   play.google.com                      4_554    626
+   google.com                           4_888    162
+   img.youtube.com                      4_898    52
+   www.youtube.com                      4_898    280
+   ampcid.google.es                     4_900    90
+   clients1.google.com                  4_906    163
+   syndicatedsearch.goog                4_910    158
+   www.google-analytics.com             4_916    292
+   android.clients.google.com           4_920    5377
+   fundingchoicesmessages.google.com    4_934    814
+Google band-4 connections (without background traffic): 755,430 | NST length = |server name| + {419, 435, 448} B in 99.23% of them
+   offset 419 B: 83.81% of the connections
+   offset 435 B: 11.33% of the connections
+   offset 448 B:  4.09% of the connections
+   server names with >= 20 connections: 222 of 226 fit
+   offset 419 B: 190 server names, 35 distinct name lengths (7-52 chars)
+   offset 435 B: 23 server names, 15 distinct name lengths (19-52 chars)
+   offset 448 B: 9 server names, 7 distinct name lengths (11-23 chars)
+   exception: play.google.com (5119 connections), NST length 262 B
+   exception: tenor.com (300 connections), NST length 263 B
+   exception: waze.com (200 connections), NST length 263 B
+   exception: web-assets.waze.com (166 connections), NST length 263 B
+Cloudflare: 672,133 connections, 2,340 addresses, 1,851 server names | server names with both signatures: 1
+   4_450: tickets 210_210 B | 1,108 server names with only this signature | 422,408 connections
+   4_466: tickets 218_218 B | 731 server names with only this signature | 247,968 connections
+table: /VD0_4SAS8TB_R5/yuri/Research/h2/nst-repo/results/tables/tab_shared.tex

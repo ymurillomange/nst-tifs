@@ -1,0 +1,7 @@
+Deep: 163,551 valid visits, 162,302 with an extracted capture (1,249 left out)
+[random ] CUMUL        accuracy 94.7% | 129,844 train / 32,458 test visits | 297 s | layer=tcp, C=131072, gamma=0.125, IQR outliers removed=8413
+[ordered] CUMUL        accuracy 94.1% | 129,850 train / 32,452 test visits | 280 s | layer=tcp, C=131072, gamma=8, IQR outliers removed=8392
+[random ] FineWP       accuracy 89.1% | 129,844 train / 32,458 test visits | 184 s | K=3, sequence features U0[33..79], statistical features ['dlen', 'alen', 'uvar', 'ustd', 'ulen'], 62 features
+[ordered] FineWP       accuracy 89.2% | 129,850 train / 32,452 test visits | 165 s | K=3, sequence features U0[33..79], statistical features ['dlen', 'alen', 'uvar', 'ustd', 'ulen', 'umax'], 63 features
+[random ] HolmesWatson accuracy 97.1% | 129,844 train / 32,458 test visits | 124 s | 129844 reference fingerprints
+[ordered] HolmesWatson accuracy 96.6% | 129,850 train / 32,452 test visits | 105 s | 129850 reference fingerprints

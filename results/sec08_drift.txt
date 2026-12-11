@@ -1,0 +1,40 @@
+excluded sites: [5, 10, 30, 33, 42, 43, 54, 55, 57, 78, 80, 84, 85, 96, 98]
+visits restricted to the 71,423 of drift_visits.txt (same visits as the state-of-the-art attacks)
+training day: 2026-09-22 (connections_20260922_d1.txt)
+day  1 (2026-09-23, 83 sites): NST 99.7% | IP 84.6% | NST + IP 98.7% | 30 sites whose IP addresses changed: NST 99.6%, IP 67.1%, NST + IP 99.0%
+day  2 (2026-09-24, 83 sites): NST 98.7% | IP 87.4% | NST + IP 97.4% | 36 sites whose IP addresses changed: NST 97.1%, IP 75.6%, NST + IP 96.4%
+day  3 (2026-09-25, 83 sites): NST 98.4% | IP 87.7% | NST + IP 98.3% | 28 sites whose IP addresses changed: NST 95.6%, IP 72.1%, NST + IP 95.2%
+day  4 (2026-09-26, 51 sites): NST 97.5% | IP 76.9% | NST + IP 96.3% | 26 sites whose IP addresses changed: NST 95.5%, IP 59.8%, NST + IP 95.0%
+day  5 (2026-09-27, 83 sites): NST 98.4% | IP 90.6% | NST + IP 98.4% | 33 sites whose IP addresses changed: NST 96.4%, IP 81.0%, NST + IP 95.9%
+day  6 (2026-09-28, 83 sites): NST 97.3% | IP 86.7% | NST + IP 98.3% | 38 sites whose IP addresses changed: NST 97.0%, IP 77.4%, NST + IP 96.5%
+day  9 (2026-10-01, 83 sites): NST 97.4% | IP 84.9% | NST + IP 98.4% | 39 sites whose IP addresses changed: NST 97.4%, IP 75.4%, NST + IP 97.3%
+day 11 (2026-10-03, 59 sites): NST 96.3% | IP 77.9% | NST + IP 98.1% | 33 sites whose IP addresses changed: NST 96.9%, IP 70.8%, NST + IP 97.0%
+day 12 (2026-10-04, 83 sites): NST 97.4% | IP 82.5% | NST + IP 97.7% | 43 sites whose IP addresses changed: NST 97.6%, IP 71.9%, NST + IP 96.4%
+day 13 (2026-10-05, 83 sites): NST 97.2% | IP 79.7% | NST + IP 96.4% | 43 sites whose IP addresses changed: NST 97.5%, IP 68.7%, NST + IP 95.1%
+day 14 (2026-10-06, 83 sites): NST 96.5% | IP 82.0% | NST + IP 97.3% | 39 sites whose IP addresses changed: NST 97.4%, IP 70.8%, NST + IP 94.6%
+day 15 (2026-10-07, 83 sites): NST 94.9% | IP 81.9% | NST + IP 96.5% | 43 sites whose IP addresses changed: NST 95.2%, IP 71.6%, NST + IP 93.9%
+day 16 (2026-10-08, 83 sites): NST 95.6% | IP 80.7% | NST + IP 96.2% | 44 sites whose IP addresses changed: NST 95.3%, IP 72.2%, NST + IP 95.1%
+day 17 (2026-10-09, 83 sites): NST 94.7% | IP 83.6% | NST + IP 95.5% | 39 sites whose IP addresses changed: NST 93.9%, IP 73.4%, NST + IP 91.7%
+day 18 (2026-10-10, 83 sites): NST 94.3% | IP 79.6% | NST + IP 95.2% | 42 sites whose IP addresses changed: NST 94.5%, IP 72.1%, NST + IP 92.6%
+day 19 (2026-10-11, 83 sites): NST 95.0% | IP 80.7% | NST + IP 96.1% | 40 sites whose IP addresses changed: NST 94.4%, IP 65.6%, NST + IP 92.1%
+day 20 (2026-10-12, 83 sites): NST 93.8% | IP 81.0% | NST + IP 95.5% | 44 sites whose IP addresses changed: NST 95.0%, IP 73.2%, NST + IP 92.3%
+day 21 (2026-10-13, 83 sites): NST 94.7% | IP 83.0% | NST + IP 95.1% | 48 sites whose IP addresses changed: NST 95.2%, IP 77.3%, NST + IP 91.7%
+day 22 (2026-10-14, 83 sites): NST 94.3% | IP 81.2% | NST + IP 94.9% | 45 sites whose IP addresses changed: NST 94.3%, IP 72.2%, NST + IP 91.4%
+day 23 (2026-10-15, 83 sites): NST 95.1% | IP 80.4% | NST + IP 95.8% | 48 sites whose IP addresses changed: NST 95.6%, IP 72.6%, NST + IP 93.1%
+day 24 (2026-10-16, 83 sites): NST 95.2% | IP 80.8% | NST + IP 94.5% | 50 sites whose IP addresses changed: NST 96.0%, IP 75.7%, NST + IP 91.3%
+day 25 (2026-10-17, 83 sites): NST 95.1% | IP 76.9% | NST + IP 95.4% | 49 sites whose IP addresses changed: NST 95.8%, IP 67.4%, NST + IP 92.5%
+day 26 (2026-10-18, 83 sites): NST 95.1% | IP 83.8% | NST + IP 94.2% | 45 sites whose IP addresses changed: NST 95.5%, IP 77.7%, NST + IP 91.1%
+day 27 (2026-10-19, 83 sites): NST 95.3% | IP 78.3% | NST + IP 95.5% | 45 sites whose IP addresses changed: NST 95.5%, IP 68.7%, NST + IP 92.6%
+day 28 (2026-10-20, 83 sites): NST 94.4% | IP 79.0% | NST + IP 95.3% | 49 sites whose IP addresses changed: NST 94.6%, IP 72.0%, NST + IP 92.9%
+day 29 (2026-10-21, 37 sites): NST 94.5% | IP 63.8% | NST + IP 89.9% | 31 sites whose IP addresses changed: NST 96.7%, IP 60.7%, NST + IP 89.7%
+complete days (at least 90% of the 83 sites): 23 of 26; left out: day 4 (51 sites), day 11 (59 sites), day 29 (37 sites)
+range over the complete days: NST 93.8-99.7% (93.9-99.6% for the sites whose IP addresses changed), IP 76.9-90.6% (65.6-81.0%), NST + IP 94.2-98.7% (91.1-99.0%) | last day: NST 94.4%, IP 79.0%, NST + IP 95.3%
+NST + IP minus NST (points), per week of the complete days: all sites | sites whose IP addresses changed | sites that kept them | share of visits of the former | break-even share
+  week 1 (days 1-6): -0.26 | -0.51 | -0.05 | 40% | n/a
+  week 2 (days 9-14): +0.33 | -1.63 | +2.21 | 49% | 58%
+  week 3 (days 15-21): +1.01 | -2.03 | +4.33 | 52% | 68%
+  week 4 (days 22-28): +0.18 | -3.17 | +4.65 | 57% | 59%
+days on which NST + IP is below NST on all sites: 1, 2, 3, 5, 13, 24, 26
+CUMUL        first day 87.9% -> last day 68.2% (range 64.7-87.9%; sites whose IP addresses changed 62.4-86.5%)
+FineWP       first day 95.1% -> last day 74.8% (range 74.8-95.1%; sites whose IP addresses changed 71.5-95.1%)
+HolmesWatson first day 95.6% -> last day 89.0% (range 88.8-95.6%; sites whose IP addresses changed 81.1-90.4%)

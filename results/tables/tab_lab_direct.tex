@@ -1,0 +1,28 @@
+\begin{table*}[!t]
+\caption{\nst Signatures in the Direct Lab Scenario\label{tab:lab-direct}}
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\scriptsize
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Library & Server & Stateless tickets & Stateful tickets & No tickets & 0-RTT \\
+\midrule
+\multirow{4}{*}{OpenSSL 3.0} & nginx 1.24 & \sig{7_271_8_271}$^\ast$ (1.3) / \sig{5_271} & \sig{7_79_8_79} (2.0) / \sig{5_79} & \sig{7_79_8_79} (2.0) / full & \sig{7_295_8_295} (0.5) / \sig{5_295} \\
+ & Apache 2.4 & \sig{7_271_8_271}$^\ast$ (1.3) / \sig{5_271} & \sig{7_79_8_79} (2.0) / \sig{5_79} & \sig{7_79_8_79} (2.0) / full & n/s \\
+ & HAProxy 2.8 & \sig{7_303_8_303}$^\ast$ (6.0) / \sig{5_303} & \sig{7_79_8_79} (2.0) / \sig{5_79} & \sig{7_79_8_79} (2.0) / full & \sig{7_311_8_311} (1.8) / \sig{5_311} \\
+ & lighttpd 1.4 & \sig{7_239_8_239}$^\ast$ ($<$0.1) / NO\_NST & \sig{7_79_8_79} (2.0) / full & n/s & n/s \\
+OpenSSL 3.5 & Node.js 22 & \sig{7_287_8_287}$^\ast$ (3.5) / NO\_NST & \sig{7_79_8_79} (2.0) / full & n/s & n/s \\
+Go crypto/tls 1.24 & net/http$^\dagger$ & \sig{7_144}$^\ast$ (0.4) / \sig{5_144} & \sig{7_71} (--) / \sig{5_71} & NO\_NST & n/s \\
+s2n-tls & s2nd & \sig{7_179}$^\ast$ (15.0) / \sig{5_179} & n/s & NO\_NST & \sig{7_190} (--) / \sig{5_190} \\
+GnuTLS 3.8 & gnutls-serv & \sig{7_257_8_257}$^\ast$ (--) / \sig{5_257_6_257} & n/s & NO\_NST & \sig{7_265_8_265} (--) / \sig{5_265_6_265} \\
+wolfSSL 5.9 & examples/server & \sig{7_246}$^\ast$ (--) / \sig{5_246} & n/s & NO\_NST & \sig{7_258} (--) / \sig{5_258} \\
+Mbed TLS 3.6 & ssl\_server2 & \sig{7_165}$^\ast$ (--) / \sig{5_165} & n/s & NO\_NST & \sig{7_181} (--) / \sig{5_181} \\
+Java 21 JSSE & SSLServerSocket$^\dagger$ & \sig{7_692}$^\ast$ (--) / \sig{5_676} & \sig{7_88} (--) / \sig{5_88} & NO\_NST & n/s \\
+\midrule
+rustls 0.23 & Rust server$^\dagger$ & \sig{4_350} (--) / \sig{4_350} & \sig{4_184}$^\ast$ ($<$0.1) / \sig{4_184} & NO\_NST & \sig{4_200} (--) / \sig{4_200} \\
+BoringSSL & Rust server$^\dagger$ & \sig{4_386}$^\ast$ ($<$0.1) / \sig{4_386} & n/s & NO\_NST & \sig{4_434} (--) / \sig{4_434} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\scriptsize Each cell: signature of the full handshake (share in \% of the connections with tickets of \ddeep; --: not observed) / signature of the resumed session. $^\ast$: default mode of the stack. $^\dagger$: minimal server written for the lab on the library API; the others are distribution packages or test servers shipped with the library; BoringSSL is used through the boring 4.22 crate. No tickets: documented option to disable resumption; 0-RTT: enabled on top of the default mode. full: the server answers the resumption attempt with a full handshake; n/s: mode not supported. Upper block: one message per record policy; lower block: coalescing policy.
+\end{table*}

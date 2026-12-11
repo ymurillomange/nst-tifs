@@ -1,0 +1,8 @@
+connections=4,012,384 | H(S)=9.83 bits | H(S|IP)=1.12 bits
+JA4S      distinct=  11 H(F)=1.71 I(S;F)=1.66 H(S|F)=8.17 AMI=0.29 | H(S|IP,F)=1.11 (reduction over the IP alone: 0.5%)
+index     distinct=  33 H(F)=1.59 I(S;F)=1.56 H(S|F)=8.27 AMI=0.27 | H(S|IP,F)=1.12 (reduction over the IP alone: 0.2%)
+length    distinct= 126 H(F)=4.70 I(S;F)=4.65 H(S|F)=5.18 AMI=0.64 | H(S|IP,F)=0.74 (reduction over the IP alone: 34.2%)
+NST       distinct= 180 H(F)=4.82 I(S;F)=4.76 H(S|F)=5.07 AMI=0.64 | H(S|IP,F)=0.74 (reduction over the IP alone: 34.2%)
+JA4S_NST  distinct= 266 H(F)=4.92 I(S;F)=4.85 H(S|F)=4.98 AMI=0.65 | H(S|IP,F)=0.74 (reduction over the IP alone: 34.3%)
+most frequent fingerprint: JA4S 54.0% of the connections | JA4S_NST 15.2%
+server = (IP, server name): 52,376 servers, H=12.28 bits | I(JA4S)=1.68 | I(JA4S_NST)=4.88

@@ -1,0 +1,20 @@
+Deep, per IP address: 52,376 servers, 40,620 on shared IP addresses (77.6%)
+   IP address only        weighted median=7 | unique=0.0% | <=2: 21.3% | per-server median=8
+   + JA4S                 weighted median=7 | unique=0.1% | <=2: 21.3% | per-server median=8
+   + JA4S_NST             weighted median=2 | unique=23.9% | <=2: 56.9% | per-server median=6
+   servers whose set shrinks with JA4S_NST over JA4S: 32.5%
+   shared IP addresses: 7,306 | with a single JA4S: 7,095 | of them split by JA4S_NST: 1,501
+Deep, per /24 prefix: 33,081 servers, 27,854 on shared /24 prefixes (84.2%)
+   /24 prefix only        weighted median=38 | unique=0.0% | <=2: 6.3% | per-server median=46
+   + JA4S                 weighted median=27 | unique=0.2% | <=2: 6.4% | per-server median=39
+   + JA4S_NST             weighted median=5 | unique=16.6% | <=2: 35.1% | per-server median=20
+   servers whose set shrinks with JA4S_NST over JA4S: 53.5%
+   shared /24 prefixes: 2,634 | with a single JA4S: 2,495 | of them split by JA4S_NST: 666
+Google: 1,174 addresses | weighted median 13 (IP) -> 1 (+ JA4S_NST) | unique 54.5% | shared addresses with a single signature: 9.1%
+Cloudflare: 2,317 addresses | weighted median 3 (IP) -> 3 (+ JA4S_NST) | unique 2.7% | shared addresses with a single signature: 92.7%
+Wide: 63,086 servers, 44,184 on shared addresses
+   IP address only        weighted median=8 | unique=0.0% | <=2: 18.7% | per-server median=8
+   + NST signature        weighted median=2 | unique=31.7% | <=2: 57.9% | per-server median=6
+Wide, server names not in Deep: 45,494 servers, 31,494 on shared addresses
+   IP address only        weighted median=7 | unique=0.0% | <=2: 18.3% | per-server median=8
+   + NST signature        weighted median=6 | unique=5.5% | <=2: 24.7% | per-server median=7

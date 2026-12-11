@@ -1,0 +1,10 @@
+1,636 sites, 163,551 visits | random forest of 10 trees | machine: Intel(R) Xeon(R) Silver 4310 CPU @ 2.10GHz, 48 cores, 252 GB RAM
+[random ] NST signatures  dims=   177 accuracy=95.7% | training 11.5 s | prediction 19,390 visits/s
+[random ] IP addresses    dims=18,880 accuracy=97.9% | training 66.0 s | prediction 4,677 visits/s
+[random ] NST + IP        dims=19,057 accuracy=99.1% | training 50.3 s | prediction 5,974 visits/s
+[ordered] NST signatures  dims=   180 accuracy=95.3% | training 11.3 s | prediction 20,091 visits/s
+[ordered] IP addresses    dims=18,661 accuracy=94.8% | training 64.5 s | prediction 4,744 visits/s
+[ordered] NST + IP        dims=18,841 accuracy=98.0% | training 51.7 s | prediction 6,161 visits/s
+NST forest: max_features=sqrt(177)=13 | depth: median 81.5 (min 63, max 95) | leaves: median 5,000
+Acc_max = 96.5% | distinct bags 46,094, shared by several sites 706, covering 15,801 visits
+most confused pairs (random split, NST): https://wikipedia.org (1 own conn.) <-> https://wiktionary.org (1): 22 | https://mail.ru (19 own conn.) <-> https://imgsmail.ru (19): 21 | https://betpawa.ug (7 own conn.) <-> https://betpawa.co.tz (7): 21 | https://samsung.com (9 own conn.) <-> https://samsungelectronics.com (9): 20 | https://skipthegames.com (1 own conn.) <-> https://e-volution.ai (1): 20

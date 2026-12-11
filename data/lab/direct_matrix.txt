@@ -1,0 +1,40 @@
+OpenSSL 3.0   nginx 1.24      S* 8601  full=['7_271_8_271']  resumed=['5_271']  0x1301 X25519
+OpenSSL 3.0   nginx 1.24      F  8602  full=['7_79_8_79']  resumed=['5_79']  0x1301 X25519
+OpenSSL 3.0   nginx 1.24      N  8603  full=['7_79_8_79']  resumed=[]  0x1301 X25519
+OpenSSL 3.0   nginx 1.24      Z  8604  full=['7_295_8_295']  resumed=['6_295']  0x1301 X25519
+OpenSSL 3.0   Apache 2.4      S* 8611  full=['7_271_8_271']  resumed=['5_271']  0x1301 X25519
+OpenSSL 3.0   Apache 2.4      F  8612  full=['7_79_8_79']  resumed=['5_79']  0x1301 X25519
+OpenSSL 3.0   Apache 2.4      N  8613  full=['7_79_8_79']  resumed=[]  0x1301 X25519
+OpenSSL 3.0   HAProxy 2.8     S* 8621  full=['7_303_8_303']  resumed=['5_303']  0x1302 X25519
+OpenSSL 3.0   HAProxy 2.8     F  8622  full=['7_79_8_79']  resumed=['5_79']  0x1302 X25519
+OpenSSL 3.0   HAProxy 2.8     N  8623  full=['7_79_8_79']  resumed=[]  0x1302 X25519
+OpenSSL 3.0   HAProxy 2.8     Z  8624  full=['7_311_8_311']  resumed=['5_311']  0x1302 X25519
+OpenSSL 3.0   lighttpd 1.4    S* 8631  full=['7_239_8_239']  resumed=['-']  0x1301 X25519
+OpenSSL 3.0   lighttpd 1.4    F  8632  full=['7_79_8_79']  resumed=[]  0x1301 X25519
+OpenSSL 3.5   Node.js 22      S* 8641  full=['7_287_8_287']  resumed=['-']  0x1302 X25519MLKEM768
+OpenSSL 3.5   Node.js 22      F  8642  full=['7_79_8_79']  resumed=[]  0x1302 X25519MLKEM768
+Go 1.24       net/http        S* 8651  full=['7_144']  resumed=['5_144']  0x1301 X25519MLKEM768
+Go 1.24       net/http        F  8652  full=['7_71']  resumed=['5_71']  0x1301 X25519MLKEM768
+Go 1.24       net/http        N  8653  full=['-']  resumed=[]  0x1301 X25519MLKEM768
+s2n-tls       s2nd            S* 8661  full=['7_179']  resumed=['5_179']  0x1301 X25519
+s2n-tls       s2nd            N  8663  full=['-']  resumed=[]  0x1301 X25519
+s2n-tls       s2nd            Z  8664  full=['7_190']  resumed=['5_190']  0x1301 X25519
+GnuTLS 3.8    gnutls-serv     S* 8671  full=['7_257_8_257']  resumed=['5_257_6_257']  0x1301 X25519
+GnuTLS 3.8    gnutls-serv     N  8673  full=['-']  resumed=[]  0x1301 X25519
+GnuTLS 3.8    gnutls-serv     Z  8674  full=['7_265_8_265']  resumed=['5_265_6_265']  0x1301 X25519
+wolfSSL 5.9   examples/server S* 8681  full=['7_246']  resumed=['5_246']  0x1302 X25519MLKEM768
+wolfSSL 5.9   examples/server N  8683  full=['-']  resumed=[]  0x1302 X25519MLKEM768
+wolfSSL 5.9   examples/server Z  8684  full=['7_258']  resumed=['-', '5_258']  0x1302 X25519MLKEM768
+Mbed TLS 3.6  ssl_server2     S* 8691  full=['7_165']  resumed=['5_165']  0x1301 X25519
+Mbed TLS 3.6  ssl_server2     N  8693  full=['-']  resumed=[]  0x1301 X25519
+Mbed TLS 3.6  ssl_server2     Z  8694  full=['7_181']  resumed=['-', '5_181']  0x1301 X25519
+Java 21 JSSE  SSLServerSocket S* 8701  full=['7_692']  resumed=['5_676']  0x1302 X25519
+Java 21 JSSE  SSLServerSocket F  8702  full=['7_88']  resumed=['5_88']  0x1302 X25519
+Java 21 JSSE  SSLServerSocket N  8703  full=['-']  resumed=[]  0x1302 X25519
+rustls 0.23   Rust server     S  8712  full=['4_350']  resumed=['4_350']  0x1301 X25519
+rustls 0.23   Rust server     F* 8711  full=['4_184']  resumed=['4_184']  0x1301 X25519
+rustls 0.23   Rust server     N  8713  full=['-']  resumed=[]  0x1301 X25519
+rustls 0.23   Rust server     Z  8714  full=['4_200']  resumed=['4_200']  0x1301 X25519
+BoringSSL     Rust server (boring 4.22) S* 8721  full=['4_386']  resumed=['4_386']  0x1301 X25519
+BoringSSL     Rust server (boring 4.22) N  8723  full=['-']  resumed=[]  0x1301 X25519
+BoringSSL     Rust server (boring 4.22) Z  8724  full=['4_434']  resumed=['4_434']  0x1301 X25519

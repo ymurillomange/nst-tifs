@@ -1,0 +1,29 @@
+\begin{table}[!t]
+\caption{Closed-World Website Fingerprinting Accuracy (\%)\label{tab:baselines}}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Classifier & Random & Ordered & Time (s) \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Bag of NST signatures, $|\Sigma| = 180$ dimensions}} \\
+RF (counts) & 95.7 & 95.3 & \textbf{13.2} \\
+RF, TF-IDF & 95.5 & 95.1 & 52.5 \\
+Linear SVM & 94.1 & 93.7 & 364.7 \\
+MLP & 95.0 & 94.7 & 2614.3 \\
+1-NN, Jaccard (random visit) & 89.9 & 88.1 & -- \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Bag of IP addresses, $|\Sigma| = 18{,}880$ dimensions}} \\
+RF (counts) & 97.9 & 94.8 & 73.0 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Bags of NST signatures and IP addresses}} \\
+RF (counts) & \textbf{99.1} & \textbf{98.0} & 55.7 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{State of the art WF attacks}} \\
+CUMUL~\cite{panchenko2016cumul} & 94.7 & 94.1 & 297.3 \\
+FineWP~\cite{shen2021finewp} & 89.1 & 89.2 & 184.0 \\
+Holmes \& Watson~\cite{holmesandwatson} & 97.1 & 96.6 & 123.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

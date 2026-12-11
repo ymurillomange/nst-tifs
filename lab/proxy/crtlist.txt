@@ -1,0 +1,3 @@
+__P__/certs/base.pem base.lab
+__P__/certs/long.pem shop.tenant-with-a-long-name.lab
+__P__/certs/zrtt.pem [allow-0rtt] zrtt.lab

@@ -1,0 +1,48 @@
+monitored=1000 | unmonitored: background class 318, never seen in Deep 318 | never seen in Wide: 17,270 sites, 17,270 visits
+[NST] threshold=0    TPR=97.0% FPR(Deep)=43.9% FPR(Wide)=46.5%
+[NST] threshold=0.1  TPR=97.0% FPR(Deep)=43.9% FPR(Wide)=46.5%
+[NST] threshold=0.2  TPR=97.0% FPR(Deep)=43.0% FPR(Wide)=43.6%
+[NST] threshold=0.3  TPR=97.0% FPR(Deep)=29.4% FPR(Wide)=28.6%
+[NST] threshold=0.4  TPR=96.8% FPR(Deep)=22.6% FPR(Wide)=19.8%
+[NST] threshold=0.5  TPR=96.6% FPR(Deep)=17.5% FPR(Wide)=12.0%
+[NST] threshold=0.6  TPR=95.0% FPR(Deep)=12.8% FPR(Wide)=9.1%
+[NST] threshold=0.7  TPR=94.0% FPR(Deep)=10.7% FPR(Wide)=7.2%
+[NST] threshold=0.8  TPR=92.5% FPR(Deep)=8.8% FPR(Wide)=5.7%
+[NST] threshold=0.9  TPR=90.2% FPR(Deep)=7.1% FPR(Wide)=5.1%
+[NST] threshold=0.95 TPR=86.7% FPR(Deep)=4.9% FPR(Wide)=4.7%
+[NST] threshold=0.99 TPR=86.4% FPR(Deep)=4.9% FPR(Wide)=4.2%
+[NST] threshold=1    TPR=86.3% FPR(Deep)=4.8% FPR(Wide)=4.2%
+[IP ] threshold=0    TPR=94.5% FPR(Deep)=41.0% FPR(Wide)=44.3%
+[IP ] threshold=0.1  TPR=94.5% FPR(Deep)=41.0% FPR(Wide)=44.3%
+[IP ] threshold=0.2  TPR=94.5% FPR(Deep)=40.8% FPR(Wide)=43.9%
+[IP ] threshold=0.3  TPR=94.4% FPR(Deep)=34.8% FPR(Wide)=37.9%
+[IP ] threshold=0.4  TPR=93.7% FPR(Deep)=24.1% FPR(Wide)=26.5%
+[IP ] threshold=0.5  TPR=91.7% FPR(Deep)=16.3% FPR(Wide)=17.7%
+[IP ] threshold=0.6  TPR=87.8% FPR(Deep)=10.6% FPR(Wide)=4.6%
+[IP ] threshold=0.7  TPR=81.9% FPR(Deep)=7.5% FPR(Wide)=2.8%
+[IP ] threshold=0.8  TPR=73.2% FPR(Deep)=4.7% FPR(Wide)=1.2%
+[IP ] threshold=0.9  TPR=60.6% FPR(Deep)=2.8% FPR(Wide)=0.6%
+[IP ] threshold=0.95 TPR=40.1% FPR(Deep)=1.3% FPR(Wide)=0.2%
+[IP ] threshold=0.99 TPR=40.1% FPR(Deep)=1.3% FPR(Wide)=0.2%
+[IP ] threshold=1    TPR=40.1% FPR(Deep)=1.3% FPR(Wide)=0.2%
+[NST+IP] threshold=0    TPR=98.0% FPR(Deep)=32.3% FPR(Wide)=31.8%
+[NST+IP] threshold=0.1  TPR=98.0% FPR(Deep)=32.3% FPR(Wide)=31.8%
+[NST+IP] threshold=0.2  TPR=98.0% FPR(Deep)=31.2% FPR(Wide)=29.7%
+[NST+IP] threshold=0.3  TPR=97.9% FPR(Deep)=21.3% FPR(Wide)=16.1%
+[NST+IP] threshold=0.4  TPR=97.5% FPR(Deep)=14.8% FPR(Wide)=7.2%
+[NST+IP] threshold=0.5  TPR=96.5% FPR(Deep)=10.1% FPR(Wide)=2.9%
+[NST+IP] threshold=0.6  TPR=94.3% FPR(Deep)=6.8% FPR(Wide)=1.2%
+[NST+IP] threshold=0.7  TPR=90.7% FPR(Deep)=4.5% FPR(Wide)=0.4%
+[NST+IP] threshold=0.8  TPR=84.1% FPR(Deep)=2.8% FPR(Wide)=0.1%
+[NST+IP] threshold=0.9  TPR=71.7% FPR(Deep)=1.5% FPR(Wide)=0.0%
+[NST+IP] threshold=0.95 TPR=47.0% FPR(Deep)=0.6% FPR(Wide)=0.0%
+[NST+IP] threshold=0.99 TPR=47.0% FPR(Deep)=0.6% FPR(Wide)=0.0%
+[NST+IP] threshold=1    TPR=47.0% FPR(Deep)=0.6% FPR(Wide)=0.0%
+TPR at FPR on Deep <= 3%: --, 5%: 86.7%, 7%: 86.7%, 10%: 92.5% | NST (lowest FPR 4.8%)
+TPR at FPR on Deep <= 3%: 60.6%, 5%: 73.2%, 7%: 73.2%, 10%: 81.9% | IP (lowest FPR 1.3%)
+TPR at FPR on Deep <= 3%: 84.1%, 5%: 90.7%, 7%: 94.3%, 10%: 94.3% | NST+IP (lowest FPR 0.6%)
+TPR at FPR on Wide <= 3%: --, 5%: 86.7%, 7%: 92.5%, 10%: 95.0% | NST (lowest FPR 4.2%)
+TPR at FPR on Wide <= 3%: 81.9%, 5%: 87.8%, 7%: 87.8%, 10%: 87.8% | IP (lowest FPR 0.2%)
+TPR at FPR on Wide <= 3%: 96.5%, 5%: 96.5%, 7%: 96.5%, 10%: 97.5% | NST+IP (lowest FPR 0.0%)
+[check, NST] background class from Wide: monitored sites recognized with their visits of Deep 95.2%, with their visit of Wide 2.0%
+[check, IP] background class from Wide: monitored sites recognized with their visits of Deep 94.3%, with their visit of Wide 0.0%

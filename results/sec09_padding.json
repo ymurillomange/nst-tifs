@@ -1,0 +1,81 @@
+{
+ "policies": [
+  {
+   "policy": "No padding",
+   "signatures": 180,
+   "I_nst": 4.75915048804262,
+   "I_ja4snst": 4.850035102620437,
+   "H_S_given_IP_nst": 0.7359480280622037,
+   "reduction_pct": 34.246898954049264,
+   "wf_accuracy": 0.9572926538473296,
+   "overhead": 0.0,
+   "I_S_nst_given_IP": 0.3833117731567466
+  },
+  {
+   "policy": "32 B",
+   "signatures": 79,
+   "I_nst": 3.3756604990355967,
+   "I_ja4snst": 3.5531923781499604,
+   "H_S_given_IP_nst": 0.9905352791992996,
+   "reduction_pct": 11.500861719456099,
+   "wf_accuracy": 0.9264161902723854,
+   "overhead": 17.89490263145302,
+   "I_S_nst_given_IP": 0.12872452201965068
+  },
+  {
+   "policy": "64 B",
+   "signatures": 61,
+   "I_nst": 2.9068212468148698,
+   "I_ja4snst": 3.156518812729468,
+   "H_S_given_IP_nst": 1.0533376573396822,
+   "reduction_pct": 5.889798222671303,
+   "wf_accuracy": 0.9032435572131698,
+   "overhead": 39.03527603539442,
+   "I_S_nst_given_IP": 0.06592214387926809
+  },
+  {
+   "policy": "128 B",
+   "signatures": 50,
+   "I_nst": 2.490781553730269,
+   "I_ja4snst": 2.9053911154793166,
+   "H_S_given_IP_nst": 1.0965502341473155,
+   "reduction_pct": 2.028980853855609,
+   "wf_accuracy": 0.8512121304759867,
+   "overhead": 91.7249647591058,
+   "I_S_nst_given_IP": 0.02270956707163485
+  },
+  {
+   "policy": "256 B",
+   "signatures": 43,
+   "I_nst": 2.4408418110598227,
+   "I_ja4snst": 2.864720970832394,
+   "H_S_given_IP_nst": 1.1092964979664242,
+   "reduction_pct": 0.8901689528807725,
+   "wf_accuracy": 0.8454342575891902,
+   "overhead": 141.60535108304688,
+   "I_S_nst_given_IP": 0.009963303252526146
+  },
+  {
+   "policy": "512 B",
+   "signatures": 34,
+   "I_nst": 2.101316042137004,
+   "I_ja4snst": 2.5547730435326628,
+   "H_S_given_IP_nst": 1.1171675271877746,
+   "reduction_pct": 0.18693372431468588,
+   "wf_accuracy": 0.7889395004738468,
+   "overhead": 217.2300968700902,
+   "I_S_nst_given_IP": 0.0020922740311757337
+  },
+  {
+   "policy": "Maximum",
+   "signatures": 33,
+   "I_nst": 1.5584878896554635,
+   "I_ja4snst": 2.0588103390337285,
+   "H_S_given_IP_nst": 1.1171717601733206,
+   "reduction_pct": 0.1865555292306248,
+   "wf_accuracy": 0.620708630124423,
+   "overhead": 576.7011519834592,
+   "I_S_nst_given_IP": 0.0020880410456296516
+  }
+ ]
+}

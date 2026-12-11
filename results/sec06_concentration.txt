@@ -1,0 +1,6 @@
+signatures=180 | record lengths=95 | top signatures for 90% of the connections with tickets=27
+server names per signature: median=4 max=4454 (7_179) | signatures of a single server name=29.4% | server names with a single signature=91.2%
+band index 4: 61.2% of the connections with tickets | entities: Google 61.4% | OneTrust 3.5% | Cloudflare 2.4% | HubSpot 1.8% | Criteo 1.0%
+band indices 7-8: 36.3% of the connections with tickets | entities: Amazon 6.1% | Adobe 3.9% | Microsoft 3.4% | Akamai 1.5% | Verizon_Media 1.0%
+packing: two or more tickets in one record=61.2%, single ticket=21.2%, tickets in separate records=17.6%
+LUT growth (mean of 10 orders): 92 signatures after 100 sites, 157 after 1,000, 180 after 1,636

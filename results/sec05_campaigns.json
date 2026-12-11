@@ -1,0 +1,37 @@
+{
+ "Deep": {
+  "sites": 1636,
+  "visits": 163551,
+  "connections": 4196962,
+  "connections_with_nst": 4156060,
+  "tickets": 7431161,
+  "server_names": 15187,
+  "ip_addresses": 19225,
+  "signatures": 180,
+  "no_ticket_pct": 0.97,
+  "background_pct": 19.2
+ },
+ "Wide": {
+  "sites": 18837,
+  "visits": 18837,
+  "connections": 420554,
+  "connections_with_nst": 417006,
+  "tickets": 748395,
+  "server_names": 46188,
+  "ip_addresses": 27497,
+  "signatures": 257
+ },
+ "Long": {
+  "sites": 83,
+  "visits": 71423,
+  "connections": 1270845,
+  "connections_with_nst": 1265118,
+  "tickets": 2241023,
+  "server_names": 1608,
+  "ip_addresses": 5522,
+  "signatures": 93,
+  "days": 27,
+  "first_day": "2026-09-22",
+  "last_day": "2026-10-21"
+ }
+}

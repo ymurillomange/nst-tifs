@@ -1,0 +1,3 @@
+Deep: sites=1,636 | visits=163,551 | connections=4,196,962 | connections_with_nst=4,156,060 | tickets=7,431,161 | server_names=15,187 | ip_addresses=19,225 | signatures=180 | no_ticket_pct=0.97 | background_pct=19.2
+Wide: sites=18,837 | visits=18,837 | connections=420,554 | connections_with_nst=417,006 | tickets=748,395 | server_names=46,188 | ip_addresses=27,497 | signatures=257
+Long: sites=83 | visits=71,423 | connections=1,270,845 | connections_with_nst=1,265,118 | tickets=2,241,023 | server_names=1,608 | ip_addresses=5,522 | signatures=93 | days=27 | first_day=2026-09-22 | last_day=2026-10-21

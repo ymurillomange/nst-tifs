@@ -1,0 +1,31 @@
+\begin{table}[!t]
+\caption{Examples of Shared Frontends in \ddeep \label{tab:shared}}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lcrr@{}}
+\toprule
+\multicolumn{4}{@{}l}{\textit{Google, 172.217.20.110}} \\
+Server name & Signature & Connections & \% \\
+\midrule
+\url{play.google.com} & \sig{4_554} & 626 & 0.02 \\
+\url{google.com} & \sig{4_888} & 162 & $<$0.01 \\
+\url{img.youtube.com} & \sig{4_898} & 52 & $<$0.01 \\
+\url{www.youtube.com} & \sig{4_898} & 280 & 0.01 \\
+\url{ampcid.google.es} & \sig{4_900} & 90 & $<$0.01 \\
+\url{clients1.google.com} & \sig{4_906} & 163 & $<$0.01 \\
+\url{syndicatedsearch.goog} & \sig{4_910} & 158 & $<$0.01 \\
+\url{www.google-analytics.com} & \sig{4_916} & 292 & 0.01 \\
+\url{android.clients.google.com} & \sig{4_920} & 5,377 & 0.13 \\
+\url{fundingchoicesmessages.google.com} & \sig{4_934} & 814 & 0.02 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Cloudflare, 2,340 IP addresses}} \\
+Tickets & Signature & Server names & \% \\
+\midrule
+$2\times210$~B, no early\_data & \sig{4_450} & 1,108 & 10.2 \\
+$2\times218$~B, early\_data (0-RTT) & \sig{4_466} & 731 & 6.0 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\scriptsize Google: Modal signatures for server names with $\ge$50 connections. Cloudflare: Connections to published IPv4 ranges. \%: share of ticket-bearing connections in \ddeep.
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[!t]
+\caption{Simulated Padding of the \nst Records in \ddeep\label{tab:padding}}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{6pt}
+\newcommand{\cl}[2]{\begin{tabular}[c]{@{}c@{}}#1\\#2\end{tabular}}
+\begin{tabular}{@{}lcccr@{}}
+\toprule
+Policy & Signatures & $I(S;\text{\nst} \mid \mathrm{IP})$ & \cl{WF}{acc.\ (\%)} & \cl{Overhead}{(B/conn.)} \\
+\midrule
+No padding  & 180 & 0.383 (34.2\%) & 95.7 & 0.0 \\
+32 B        & 79 & 0.129 (11.5\%) & 92.6 & 17.9 \\
+64 B        & 61 & 0.066 (5.9\%) & 90.3 & 39.0 \\
+128 B       & 50 & 0.023 (2.0\%) & 85.1 & 91.7 \\
+256 B       & 43 & 0.010 (0.9\%) & 84.5 & 141.6 \\
+512 B       & 34 & 0.002 (0.2\%) & 78.9 & 217.2 \\
+Maximum     & 33 & 0.002 (0.2\%) & 62.1 & 576.7 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+
+\raggedright\footnotesize $I(S;\text{\nst} \mid \mathrm{IP}) = H(S \mid \mathrm{IP}) - H(S \mid \mathrm{IP}, \text{\nst})$: bits about the server name leaked by the padded \nst beyond the IP address; in parentheses, relative to $H(S \mid \mathrm{IP}) = 1.12$ bits. WF acc.: closed-world accuracy (random split).
+\end{table}

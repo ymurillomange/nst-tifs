@@ -1,0 +1,44 @@
+nginx 1.24           base  base.lab                           full=['7_271_8_271']  resumed=['5_271']  0x1301 X25519
+nginx 1.24           long  shop.tenant-with-a-long-name.lab   full=['7_303_8_287']  resumed=['5_287']  0x1301 X25519
+nginx 1.24           mode  mode.lab                           full=['-']  resumed=[]  0x1301 X25519
+nginx 1.24           notk  notk.lab                           full=['-']  resumed=[]  0x1301 X25519
+nginx 1.24           zrtt  zrtt.lab                           full=['7_271_8_271']  resumed=['5_271']  0x1301 X25519
+   == tenants different from the base tenant: 3 of 4
+
+HAProxy 2.8          base  base.lab                           full=['7_303_8_303']  resumed=['5_303']  0x1302 X25519
+HAProxy 2.8          long  shop.tenant-with-a-long-name.lab   full=['7_319_8_319']  resumed=['5_319']  0x1302 X25519
+HAProxy 2.8          zrtt  zrtt.lab                           full=['7_303_8_303']  resumed=['5_303']  0x1302 X25519
+   == tenants different from the base tenant: 1 of 2
+
+Go reverse proxy     base  base.lab                           full=['7_144']  resumed=['5_144']  0x1301 X25519MLKEM768
+Go reverse proxy     long  shop.tenant-with-a-long-name.lab   full=['7_144']  resumed=['5_144']  0x1301 X25519MLKEM768
+Go reverse proxy     mode  mode.lab                           full=['7_71']  resumed=['5_71']  0x1301 X25519MLKEM768
+Go reverse proxy     notk  notk.lab                           full=['-']  resumed=[]  0x1301 X25519MLKEM768
+Go reverse proxy     data  data.lab                           full=['7_195']  resumed=['5_195']  0x1301 X25519MLKEM768
+   == tenants different from the base tenant: 3 of 4
+
+rustls Acceptor      base  base.lab                           full=['4_184']  resumed=['4_184']  0x1301 X25519
+rustls Acceptor      long  shop.tenant-with-a-long-name.lab   full=['4_184']  resumed=['4_184']  0x1301 X25519
+rustls Acceptor      mode  mode.lab                           full=['4_354']  resumed=['4_354']  0x1301 X25519
+rustls Acceptor      notk  notk.lab                           full=['-']  resumed=[]  0x1301 X25519
+rustls Acceptor      zrtt  zrtt.lab                           full=['4_200']  resumed=['4_200']  0x1301 X25519
+   == tenants different from the base tenant: 3 of 4
+
+OpenSSL edge (C)     base  base.lab                           full=['7_255_8_255']  resumed=['5_255']  0x1301 X25519
+OpenSSL edge (C)     long  shop.tenant-with-a-long-name.lab   full=['7_287_8_287']  resumed=['5_287']  0x1301 X25519
+OpenSSL edge (C)     mode  mode.lab                           full=['-']  resumed=[]  0x1301 X25519
+OpenSSL edge (C)     notk  notk.lab                           full=['-']  resumed=[]  0x1301 X25519
+OpenSSL edge (C)     zrtt  zrtt.lab                           full=['7_87_8_87']  resumed=[]  0x1301 X25519
+OpenSSL edge (C)     data  data.lab                           full=['7_319_8_319']  resumed=['5_319']  0x1301 X25519
+OpenSSL edge (C)     dfrd  dfrd.lab                           full=['14_319']  resumed=['12_319']  0x1301 X25519
+   == tenants different from the base tenant: 6 of 6
+
+HAProxy passthrough  base  base.lab                           full=['7_271_8_271']  resumed=['5_271']  0x1301 X25519
+HAProxy passthrough  long  shop.tenant-with-a-long-name.lab   full=['7_303_8_287']  resumed=['5_303']  0x1301 X25519
+HAProxy passthrough  mode  mode.lab                           full=['7_79_8_79']  resumed=['5_79']  0x1301 X25519
+HAProxy passthrough  notk  notk.lab                           full=['7_79_8_79']  resumed=[]  0x1301 X25519
+HAProxy passthrough  zrtt  zrtt.lab                           full=['7_279_8_279']  resumed=['5_279']  0x1301 X25519
+HAProxy passthrough  gosv  gosv.lab                           full=['7_144']  resumed=['5_144']  0x1301 X25519MLKEM768
+HAProxy passthrough  bssl  bssl.lab                           full=['4_386']  resumed=['4_386']  0x1301 X25519
+   == tenants different from the base tenant: 6 of 6
+
