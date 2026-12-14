@@ -22,7 +22,17 @@ else
     if command -v curl >/dev/null; then curl -fL -o "$ARCHIVE" "$URL"; else wget -O "$ARCHIVE" "$URL"; fi
 fi
 
-echo "$SHA256  $ARCHIVE" | sha256sum -c -
+if ! echo "$SHA256  $ARCHIVE" | sha256sum -c --status -; then
+    if head -c 1024 "$ARCHIVE" | grep -qiE '<!doctype|<html'; then
+        echo "Zenodo returned a web page instead of $FILE: the files of the record are not public yet." >&2
+        echo "Download it by hand (e.g. with the access link you were given) and run: $0 /path/to/$FILE" >&2
+    else
+        echo "$ARCHIVE does not match the expected SHA-256: the download is incomplete or corrupted." >&2
+    fi
+    [ $# -gt 0 ] || rm -f "$ARCHIVE"
+    exit 1
+fi
+echo "$ARCHIVE: checksum OK"
 # the archive holds processed_data/<files>: drop that folder, and its README and checksums, which describe the record
 zstd -dc "$ARCHIVE" | tar -xf - -C data --strip-components=1 \
     --exclude=processed_data/README.txt --exclude=processed_data/SHA256SUMS
