@@ -37,6 +37,9 @@ into `data/`:
 ./get_data.sh
 ```
 
+While the files of the record are restricted, the script needs the token of
+the access link (the part after `?token=`): `ZENODO_TOKEN=<token> ./get_data.sh`.
+
 The raw captures of the rest of the crawls (about 1.25 TB for Deep) are
 available upon request at <http://dataset.tlm.unavarra.es/datasets/index.html>.
 
