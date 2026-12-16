@@ -20,19 +20,14 @@ if [ $# -gt 0 ]; then
 else
     [ "$ZENODO_RECORD" != "XXXXXXX" ] || { echo "The Zenodo record id is not set in $0" >&2; exit 1; }
     ARCHIVE=$FILE
-    RECORD="https://zenodo.org/records/$ZENODO_RECORD"
-    URL="$RECORD/files/$FILE?download=1"
+    URL="https://zenodo.org/records/$ZENODO_RECORD/files/$FILE?download=1"
     echo "downloading $URL"
-    JAR=$(mktemp)
-    trap 'rm -f "$JAR"' EXIT
-    if [ -n "${ZENODO_TOKEN:-}" ]; then
-        # open the record with the access link first: Zenodo keeps the token in the session cookie
-        URL="$URL&token=$ZENODO_TOKEN"
-        if command -v curl >/dev/null; then curl -sSL -c "$JAR" -o /dev/null "$RECORD?token=$ZENODO_TOKEN" || true
-        else wget -q --save-cookies "$JAR" --keep-session-cookies -O /dev/null "$RECORD?token=$ZENODO_TOKEN" || true; fi
-    fi
-    if command -v curl >/dev/null; then ok=0; curl -fL -b "$JAR" -o "$ARCHIVE" "$URL" || ok=$?
-    else ok=0; wget --load-cookies "$JAR" -O "$ARCHIVE" "$URL" || ok=$?; fi
+    [ -z "${ZENODO_TOKEN:-}" ] || URL="$URL&token=$ZENODO_TOKEN"
+    # Zenodo answers 403 to the default user agent of curl
+    UA="nst-tifs-get_data/1.0 (+https://github.com/ymurillomange/nst-tifs)"
+    ok=0
+    if command -v curl >/dev/null; then curl -fL -A "$UA" -o "$ARCHIVE" "$URL" || ok=$?
+    else wget -U "$UA" -O "$ARCHIVE" "$URL" || ok=$?; fi
     if [ "$ok" -ne 0 ]; then
         rm -f "$ARCHIVE"
         if [ -n "${ZENODO_TOKEN:-}" ]; then
