@@ -11,7 +11,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-ZENODO_RECORD="25102003"   # Zenodo record id, as in https://zenodo.org/records/<id>
+ZENODO_RECORD="25102003"
 FILE=processed_data.tar.zst
 SHA256=cd222ec3b6aa52345257bf2a6b4f0e2a77c90ab6b9383e688915f45ee6e66e72
 
@@ -28,7 +28,7 @@ fi
 
 if ! echo "$SHA256  $ARCHIVE" | sha256sum -c --status -; then
     if head -c 1024 "$ARCHIVE" | grep -qiE '<!doctype|<html'; then
-        echo "Zenodo returned a web page instead of $FILE: the files of the record are not public yet." >&2
+        echo "The files of the record are not public yet." >&2
         echo "If you have an access link, run: ZENODO_TOKEN=<token of the link> $0" >&2
         echo "or download $FILE with the link in a browser and run: $0 /path/to/$FILE" >&2
     else
